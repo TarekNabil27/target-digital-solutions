@@ -43,10 +43,10 @@ const industries=[
 ['🌐','أي نشاط آخر','Any other business','احكِ لنا عن مشروعك، ونصمم حلًا رقميًا يناسب طبيعة نشاطك.','Tell us about your business and we’ll design a suitable digital solution.',[0,4,7]]
 ];
 const work=[
-['food','الشرقاوي','Al Sharqawi','منيو رقمي • سلة • QR • طلبات واتساب','Digital menu • Cart • QR • WhatsApp checkout','https://sharqawi-menu.yom-cloudflare--v66e.workers.dev/','menu','🍽️','نموذج منشور','Live demo'],
+['food','الشرقاوي','Al Sharqawi','منيو رقمي • سلة • QR • طلبات واتساب','Digital menu • Cart • QR • WhatsApp checkout','./sharqawi-demo.html','menu','🍽️','معاينة تفاعلية','Interactive demo'],
 ['fashion','A2Z','A2Z','تجربة عرض ملابس ومنتجات تفاعلية','Interactive clothing and product showcase','https://tareknabil27.github.io/a2z-jacket-rack/','fashion','👕','نموذج منشور','Live demo'],
 ['events','يوم وناس','Yom & Nas','منصة تجارب ودعوات إلكترونية للمناسبات','Interactive digital invitations and experiences','https://yomwnas.yom-cloudflare--v66e.workers.dev/','events','💌','موقع منشور','Live website'],
-['company','DAK Business Online','DAK Business Online','موقع تعريفي عربي وإنجليزي','Arabic and English business website','https://tareknabil27.github.io/dak-business-online/','company','🌐','نموذج عمل','Project showcase']
+['company','DAK Business Online','DAK Business Online','موقع تعريفي عربي وإنجليزي','Arabic and English business website','./dak-demo.html','company','🌐','معاينة للعرض','Portfolio demo']
 ];
 const steps=[['نفهم فكرتك','Understand','نتعرف على هدفك ونشاطك والجمهور اللي عايز توصله.','We learn your goals, business and target audience.'],['نخطط ونصمم','Plan & design','نحدد الحل ونصمم معاينة تناسب هويتك.','We define the solution and design a brand-led preview.'],['نطور ونجرب','Build & test','ننفذ الوظائف ونراجع تجربة الاستخدام على الموبايل والكمبيوتر.','We build features and test the experience on mobile and desktop.'],['نطلق وندعم','Launch & support','نجهز النشر ونوضح لك طريقة الإدارة والدعم المتفق عليه.','We prepare launch, explain management and agree support.']];
 const t=(a,b)=>language==='ar'?a:b;
