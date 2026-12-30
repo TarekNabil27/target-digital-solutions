@@ -48,7 +48,7 @@ const work=[
 ['events','يوم وناس','Yom & Nas','منصة تجارب ودعوات إلكترونية للمناسبات','Interactive digital invitations and experiences','https://yomwnas.yom-cloudflare--v66e.workers.dev/','events','💌','موقع منشور','Live website'],
 ['company','DAK Business Online','DAK Business Online','موقع تعريفي عربي وإنجليزي','Arabic and English business website','./dak-demo.html','company','🌐','معاينة للعرض','Portfolio demo'],
 ['company','طارق نبيل','Tarek Nabil','بورتفوليو شخصي • فيديوهات وأعمال إبداعية','Personal portfolio • Videos and creative work','https://tareknabil27.github.io/portfolio/','company','🎬','موقع منشور','Live portfolio'],
-['company','Target Marketing Academy','Target Marketing Academy','موقع أكاديمية • المسارات والبرامج التدريبية','Academy website • Learning tracks and programs','https://targetmarketing25.github.io/target-marketing-landing-page/','company','🎓','موقع منشور','Live website']
+['company','Target Marketing Academy','Target Marketing Academy','موقع أكاديمية • المسارات والبرامج التدريبية','Academy website • Learning tracks and programs','./share-academy.html','company','🎓','موقع منشور','Live website']
 ];
 const steps=[['نفهم فكرتك','Understand','نتعرف على هدفك ونشاطك والجمهور اللي عايز توصله.','We learn your goals, business and target audience.'],['نخطط ونصمم','Plan & design','نحدد الحل ونصمم معاينة تناسب هويتك.','We define the solution and design a brand-led preview.'],['نطور ونجرب','Build & test','ننفذ الوظائف ونراجع تجربة الاستخدام على الموبايل والكمبيوتر.','We build features and test the experience on mobile and desktop.'],['نطلق وندعم','Launch & support','نجهز النشر ونوضح لك طريقة الإدارة والدعم المتفق عليه.','We prepare launch, explain management and agree support.']];
 const t=(a,b)=>language==='ar'?a:b;
