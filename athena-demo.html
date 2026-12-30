@@ -134,6 +134,6 @@ document.querySelectorAll('[data-dash]').forEach(b=>b.onclick=()=>setDash(b.data
 $('qrTable').onchange=renderQR;$('copyQR').onclick=async()=>{try{await navigator.clipboard.writeText($('qrLink').value);toast('تم نسخ الرابط')}catch{$('qrLink').select();toast('انسخ الرابط المحدد')}};
 addEventListener('storage',e=>{if([menuKey,ordersKey,ticketKey,null].includes(e.key))renderAll()});
 switchView(view);
-if(view==='menu'&&!table){let show=true;try{show=sessionStorage.getItem('athenaIntroV1')!=='1'||params.get('intro')==='1'}catch{}if(show){const intro=$('intro');intro.hidden=false;let finished=false;function finish(){if(finished)return;finished=true;try{sessionStorage.setItem('athenaIntroV1','1')}catch{}intro.classList.add('leaving');setTimeout(()=>intro.hidden=true,500)}$('enter').onclick=finish;setTimeout(finish,3400)}}
+if((view==='menu'&&!table)||params.get('intro')==='1'){let show=true;try{show=sessionStorage.getItem('athenaIntroV1')!=='1'||params.get('intro')==='1'}catch{}if(show){const intro=$('intro');intro.hidden=false;let finished=false;function finish(){if(finished)return;finished=true;try{sessionStorage.setItem('athenaIntroV1','1')}catch{}intro.classList.add('leaving');setTimeout(()=>intro.hidden=true,500)}$('enter').onclick=finish;setTimeout(finish,3400)}}
 })();
 </script></body></html>
