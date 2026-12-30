@@ -43,7 +43,7 @@ const industries=[
 ['🌐','أي نشاط آخر','Any other business','احكِ لنا عن مشروعك، ونصمم حلًا رقميًا يناسب طبيعة نشاطك.','Tell us about your business and we’ll design a suitable digital solution.',[0,4,7]]
 ];
 const work=[
-['food','الشرقاوي','Al Sharqawi','منيو رقمي • سلة • QR • طلبات واتساب','Digital menu • Cart • QR • WhatsApp checkout','','menu','🍽️','معاينة خاصة','Private preview'],
+['food','الشرقاوي','Al Sharqawi','منيو رقمي • سلة • QR • طلبات واتساب','Digital menu • Cart • QR • WhatsApp checkout','https://sharqawi-menu.yom-cloudflare--v66e.workers.dev/','menu','🍽️','نموذج منشور','Live demo'],
 ['fashion','A2Z','A2Z','تجربة عرض ملابس ومنتجات تفاعلية','Interactive clothing and product showcase','https://tareknabil27.github.io/a2z-jacket-rack/','fashion','👕','نموذج منشور','Live demo'],
 ['events','يوم وناس','Yom & Nas','منصة تجارب ودعوات إلكترونية للمناسبات','Interactive digital invitations and experiences','https://yomwnas.yom-cloudflare--v66e.workers.dev/','events','💌','موقع منشور','Live website'],
 ['company','DAK Business Online','DAK Business Online','موقع تعريفي عربي وإنجليزي','Arabic and English business website','https://tareknabil27.github.io/dak-business-online/','company','🌐','نموذج عمل','Project showcase']
